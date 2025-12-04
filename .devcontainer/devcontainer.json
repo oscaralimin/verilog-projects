@@ -1,0 +1,14 @@
+{
+  "name": "Verilog Dev",
+  "image": "verilog-env", 
+  "workspaceFolder": "/workspace",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "settings": {
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "editor.formatOnSave": true
+  },
+  "extensions": [
+    "mshr-h.veriloghdl",
+    "ms-vscode.makefile-tools"
+  ]
+}
